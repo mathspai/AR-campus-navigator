@@ -1,0 +1,190 @@
+:root {
+  --ink: #14232b;
+  --muted: #596a72;
+  --blue: #0b5a78;
+  --cyan: #dff2f6;
+  --green: #5a8f20;
+  --paper: #f7fafb;
+  --line: #cbd9de;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  padding: 24px min(6vw, 72px);
+}
+
+nav a {
+  color: #eaf7fa;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.hero {
+  min-height: 68vh;
+  background:
+    linear-gradient(90deg, rgba(7, 55, 75, 0.94), rgba(11, 90, 120, 0.78)),
+    url("assets/prototype-2.png") center / cover;
+  color: white;
+}
+
+.hero-content {
+  width: min(980px, 88vw);
+  margin: 0 auto;
+  padding: 80px 0 96px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.hero .eyebrow {
+  color: #a8d84c;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 16px;
+  max-width: 760px;
+  font-size: clamp(56px, 9vw, 104px);
+  line-height: 0.95;
+}
+
+h2 {
+  color: var(--blue);
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.08;
+}
+
+h3 {
+  color: var(--blue);
+  font-size: 22px;
+}
+
+.subtitle {
+  max-width: 680px;
+  font-size: 22px;
+  color: #eaf7fa;
+}
+
+.team {
+  margin-top: 36px;
+  font-weight: 700;
+}
+
+.section {
+  width: min(1120px, 90vw);
+  margin: 0 auto;
+  padding: 72px 0;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.highlight {
+  width: 100%;
+  padding: 64px min(6vw, 72px);
+  background: var(--cyan);
+  border-block: 1px solid var(--line);
+}
+
+.highlight h2,
+.highlight p {
+  width: min(960px, 90vw);
+  margin-inline: auto;
+}
+
+.highlight p {
+  font-size: 22px;
+}
+
+.scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.scenario-grid article {
+  border-left: 6px solid var(--green);
+  padding: 24px;
+  background: white;
+  box-shadow: 0 1px 0 rgba(20, 35, 43, 0.08);
+}
+
+.image-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.storyboard,
+.prototype {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.image-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: white;
+  border: 1px solid var(--line);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.video {
+  padding-bottom: 96px;
+}
+
+.video-link {
+  display: inline-flex;
+  margin-top: 8px;
+  padding: 14px 18px;
+  background: var(--blue);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  nav {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .two-column,
+  .scenario-grid,
+  .storyboard,
+  .prototype {
+    grid-template-columns: 1fr;
+  }
+}
