@@ -8,128 +8,260 @@
   </head>
   <body>
     <header class="hero">
-      <nav>
-        <a href="#idea">Idea</a>
-        <a href="#design">Design</a>
+      <nav aria-label="Primary navigation">
+        <a href="#background">Background</a>
         <a href="#prototype">Prototype</a>
-        <a href="#demo">Demo Video</a>
+        <a href="#demo">Demo</a>
+        <a href="#evaluation">Evaluation</a>
       </nav>
       <div class="hero-content">
-        <p class="eyebrow">Mixed Reality Campus Navigation</p>
+        <p class="eyebrow">MR Campus Navigation System</p>
         <h1>CampusConnect</h1>
         <p class="subtitle">
-          Hands-free AR navigation for finding classrooms, events, study spaces,
-          and campus destinations.
+          A hands-free campus navigation concept that combines AR guidance,
+          room-level cues, and social activity discovery.
         </p>
         <p class="team">David Loja · Minghao Wong</p>
       </div>
     </header>
 
     <main>
-      <section id="idea" class="section two-column">
+      <section class="section compact">
+        <h2>Team Contributions</h2>
+        <div class="contribution-grid">
+          <article>
+            <h3>David Loja</h3>
+            <p>
+              Problem framing, persona development, storyboard concept, user
+              scenario design, Unity prototype development, evaluation planning,
+              and presentation/report content.
+            </p>
+          </article>
+          <article>
+            <h3>Minghao Wong</h3>
+            <p>
+              Prototype concept development, indoor navigation pipeline planning,
+              Spectacles demo exploration, technical flow, website assets, and
+              report integration.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="background" class="section two-column">
         <div>
-          <p class="eyebrow">Problem</p>
-          <h2>Phone-based AR navigation still asks students to hold and watch a screen.</h2>
+          <p class="eyebrow">Background</p>
+          <h2>Campus navigation needs room-level guidance, not just a map pin.</h2>
         </div>
         <div>
           <p>
-            Existing AR navigation systems can help with directions, but they often
-            require users to hold up a phone while walking. On campus, this can be
-            inconvenient and distracting, especially when students need room-level
-            guidance inside unfamiliar buildings.
+            Current AR navigation tools usually require users to hold up a phone,
+            look through the screen, and follow visual directions. This is
+            inconvenient when students are carrying bags, walking in crowds, or
+            trying to reach a classroom quickly.
           </p>
           <p>
-            CampusConnect explores a wearable AR navigation experience using
-            Spectacles so students can see directions and destination cues while
-            keeping their hands free.
+            CampusConnect combines spatial navigation with a social information
+            layer. AR arrows guide students to destinations, highlighted doors
+            confirm rooms or event spaces, and social icons can show nearby
+            events, study groups, or clubs.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Core User Scenarios</h2>
+        <div class="scenario-grid">
+          <article>
+            <h3>Academic Navigation</h3>
+            <p>
+              A first-year student follows AR arrows to find the correct
+              classroom. The door is highlighted with course or room details to
+              reduce confusion.
+            </p>
+          </article>
+          <article>
+            <h3>Social Discovery</h3>
+            <p>
+              A social student sees nearby event icons, selects an activity, and
+              starts navigation directly to the meeting location.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section media-section">
+        <p class="eyebrow">Storyboard</p>
+        <h2>Two intended user stories</h2>
+        <p>
+          James uses CampusConnect to find a classroom, while Sam uses it to
+          discover and navigate to a social activity.
+        </p>
+        <div class="image-list">
+          <figure>
+            <img src="assets/storyboard-1.png" alt="James starts from an unfamiliar campus entrance">
+            <figcaption>James starts from an unfamiliar campus entrance.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/storyboard-2.png" alt="James follows AR guidance and confirms the classroom">
+            <figcaption>James follows AR guidance and confirms the classroom.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/storyboard-3.png" alt="Sam discovers nearby campus activities">
+            <figcaption>Sam discovers nearby campus activities.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/storyboard-4.png" alt="Sam arrives and meets people at the activity">
+            <figcaption>Sam arrives and meets people at the activity.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="prototype" class="section media-section">
+        <p class="eyebrow">Low-Fidelity Prototype</p>
+        <h2>Route layout and destination selection</h2>
+        <p>
+          The low-fidelity prototype uses a simplified campus map to think
+          through route layout, direction cues, and destination selection before
+          building the wearable AR demo.
+        </p>
+        <figure class="single-figure small">
+          <img src="assets/lowfi-map.png" alt="Campus route and minimap concept">
+          <figcaption>Campus route / minimap concept.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section media-section">
+        <p class="eyebrow">Reality Sketches</p>
+        <h2>Testing interface placement in physical space</h2>
+        <p>
+          Reality sketches show what users may see while using the app in a real
+          environment. These sketches support the transition from concept drawings
+          to the Spectacles and Meta Quest demo direction.
+        </p>
+        <div class="image-list split">
+          <figure>
+            <img src="assets/rough-sketch.jpg" alt="Rough paper sketch of AR navigation cues">
+            <figcaption>Rough paper view of AR navigation cues.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/prototype-1.png" alt="Paper prototype held in physical space">
+            <figcaption>Holding a paper prototype in a physical space.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/prototype-2.png" alt="Interface placement tested against a real wall">
+            <figcaption>Testing interface placement against a real wall.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section media-section">
+        <p class="eyebrow">Reality Sequence</p>
+        <h2>How arrows, minimaps, and level views work together</h2>
+        <p>
+          The reality sequence explains how arrows, minimaps, room selection, and
+          building-level views work together. It also shows how the system could
+          support more detailed 3D views when users need extra spatial context.
+        </p>
+        <div class="image-list split">
+          <figure>
+            <img src="assets/reality-1.jpg" alt="Step-by-step navigation flow sketch">
+            <figcaption>Step-by-step navigation flow.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/reality-2.jpg" alt="Detailed 3D level-view sketch">
+            <figcaption>Detailed 3D / level-view sketch.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="demo" class="section demo-section">
+        <div>
+          <p class="eyebrow">Working Prototype</p>
+          <h2>Spectacles and Meta Quest demo direction</h2>
+          <p>
+            The team explored a Spectacles-based demo to show the core value of
+            CampusConnect through wearable AR. Due to complexity in the
+            Spectacles development workflow, the current demo uses Spectacles /
+            Unity planning and Meta Quest Oculus support to demonstrate navigation
+            across the user environment through LiDAR scan labeling.
+          </p>
+          <ul>
+            <li>Development platform: Spectacles / Unity workflow</li>
+            <li>Display: Spectacles plus Meta Quest Oculus</li>
+            <li>Tracking: MultiSet path-relative navigation cues</li>
+            <li>Interaction: destination selection, AR cues, and arrival confirmation</li>
+          </ul>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata">
+            <source src="assets/CampusConnectPrototype_Vid.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p>CampusConnect prototype video.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>User Scenario Implementation</h2>
+        <div class="scenario-grid">
+          <article>
+            <h3>Scenario 1: Classroom Navigation</h3>
+            <p>
+              Visual implementation: route arrows, waypoint labels, classroom
+              label, destination door highlight, and optional floor context.
+            </p>
+            <p>
+              Interaction implementation: select a classroom, load route cues,
+              progress through cue sequence, and confirm arrival.
+            </p>
+          </article>
+          <article>
+            <h3>Scenario 2: Activity Navigation</h3>
+            <p>
+              Visual implementation: social icons, activity labels, and route
+              arrows leading to the event room or meeting area.
+            </p>
+            <p>
+              Interaction implementation: select an event icon or activity name,
+              switch into navigation mode, and confirm the event location.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="evaluation" class="section two-column">
+        <div>
+          <p class="eyebrow">Evaluation</p>
+          <h2>Plan for testing clarity, efficiency, and satisfaction</h2>
+        </div>
+        <div>
+          <p>
+            The prototype should be evaluated with 3-5 undergraduate or graduate
+            students, preferably including first-year or campus-unfamiliar
+            students.
+          </p>
+          <ul>
+            <li>Effectiveness: success rate, arrival accuracy, wrong-turn count</li>
+            <li>Efficiency: completion time, help requests, route corrections</li>
+            <li>Satisfaction: clarity, confidence, safety, stress, usefulness</li>
+          </ul>
+          <p>
+            Results will be updated after user testing because the original
+            prototype had an SDK issue that could not be solved before the
+            report update.
           </p>
         </div>
       </section>
 
       <section class="section highlight">
-        <h2>Project Goal</h2>
+        <h2>Future Work</h2>
         <p>
-          Build an MR navigation experience that guides students to classrooms and
-          campus activities with AR arrows, highlighted destination doors, minimaps,
-          and lightweight social information.
+          Future work includes improving indoor tracking accuracy, connecting
+          routes to real building maps, adding reliable room and course
+          information, expanding event and club data, and refining the wearable
+          AR interaction so users can select destinations naturally.
         </p>
-      </section>
-
-      <section id="design" class="section">
-        <p class="eyebrow">Conceptual Design</p>
-        <h2>Two core user scenarios</h2>
-        <div class="scenario-grid">
-          <article>
-            <h3>Scenario 1: Classroom Navigation</h3>
-            <p>
-              A first-year student selects a classroom destination, follows AR
-              arrows through campus spaces, and confirms the correct room when the
-              door is highlighted.
-            </p>
-          </article>
-          <article>
-            <h3>Scenario 2: Activity Discovery</h3>
-            <p>
-              A social student sees nearby event or club icons, selects an activity,
-              and starts navigation directly to the meeting location.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section">
-        <p class="eyebrow">Storyboard</p>
-        <h2>How the experience unfolds</h2>
-        <div class="image-grid storyboard">
-          <img src="assets/storyboard-1.png" alt="Storyboard panel 1">
-          <img src="assets/storyboard-2.png" alt="Storyboard panel 2">
-          <img src="assets/storyboard-3.png" alt="Storyboard panel 3">
-          <img src="assets/storyboard-4.png" alt="Storyboard panel 4">
-        </div>
-      </section>
-
-      <section id="prototype" class="section">
-        <p class="eyebrow">Prototype</p>
-        <h2>Low-fidelity screens and reality sketches</h2>
-        <div class="image-grid prototype">
-          <img src="assets/prototype-1.png" alt="Low-fidelity prototype">
-          <img src="assets/prototype-2.png" alt="Reality sequence">
-          <img src="assets/reality-1.jpg" alt="Reality sketch 1">
-          <img src="assets/reality-2.jpg" alt="Reality sketch 2">
-        </div>
-      </section>
-
-      <section class="section two-column">
-        <div>
-          <p class="eyebrow">Working Demo</p>
-          <h2>Spectacles demo direction</h2>
-        </div>
-        <div>
-          <p>
-            The current demo direction uses Spectacles to demonstrate the core
-            hands-free value of CampusConnect. The demo focuses on visible AR
-            direction cues, destination confirmation, and simple campus information
-            in the field of view.
-          </p>
-          <ul>
-            <li>Development platform: Spectacles / Lens Studio workflow</li>
-            <li>Display: wearable AR display</li>
-            <li>Interaction: selecting a destination and following AR cues</li>
-            <li>Evaluation focus: clarity, confidence, safety, and usefulness</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="demo" class="section video">
-        <p class="eyebrow">Demo Video</p>
-        <h2>Project showcase video</h2>
-        <p>
-          Replace the placeholder below with the final YouTube, Google Drive, or
-          project video link before submission.
-        </p>
-        <a class="video-link" href="#" aria-label="Demo video placeholder">
-          Demo video link coming soon
-        </a>
       </section>
     </main>
   </body>

@@ -1,83 +1,63 @@
-# CampusConnect Demo Video Script
+# CampusConnect Demo Video Notes
 
 Target length: 2-3 minutes
 
-## 0:00-0:10 - Title
+## Required Content
 
-Show:
-- CampusConnect
-- David Loja and Minghao Wong
+- Title: CampusConnect
+- Team members: David Loja and Minghao Wong
 - Date
+- Project goal
+- Low-fidelity prototype
+- Working prototype / demo progress
+
+## Suggested Structure
+
+### 0:00-0:10 - Title
+
+Show CampusConnect title, team members, and date.
 
 Narration:
-CampusConnect is a mixed-reality campus navigation system designed to help students find classrooms, events, and study spaces without holding up a phone.
+CampusConnect is an MR campus navigation system designed to help students find classrooms, events, and study spaces with less phone distraction.
 
-## 0:10-0:35 - Problem and Goal
+### 0:10-0:35 - Problem and Goal
 
-Show:
-- A phone-based AR navigation example or a simple title card
-- One storyboard image
+Show storyboard or campus navigation concept.
 
 Narration:
-Current AR navigation tools usually require users to hold a phone and watch the screen while walking. On campus, students often need more detailed guidance, including building entrances, floor transitions, and the correct classroom door. Our goal is to make navigation hands-free and easier to understand through wearable AR.
+Current AR navigation tools usually require students to hold up a phone and follow directions through a screen. Campus students often need more detailed guidance, such as the correct entrance, floor, hallway, and classroom door. Our goal is to make navigation more hands-free and easier to understand.
 
-## 0:35-1:05 - Conceptual Design
+### 0:35-1:05 - Conceptual Design
 
-Show:
-- Storyboard panels
-- Low-fidelity prototype screens
+Show storyboard, low-fidelity prototype, and reality sketches.
 
 Narration:
-CampusConnect combines spatial navigation with a social information layer. AR arrows guide students to destinations, highlighted doors confirm the correct room, and social icons can show nearby events, study groups, or clubs.
+CampusConnect combines spatial navigation with a social information layer. AR arrows guide students to destinations, highlighted doors confirm rooms or event spaces, and social icons can show nearby events, study groups, or clubs.
 
-## 1:05-1:45 - Working Prototype / Spectacles Demo
+### 1:05-1:50 - Working Prototype
 
-Show:
-- Spectacles demo recording, Lens Studio preview, or a mock walkthrough
-- AR arrows or destination cues if available
+Show the prototype video.
 
 Narration:
-For the current demo, we are exploring Spectacles as the display platform. This supports the main project goal because users can see navigation cues in their field of view while keeping their hands free. The demo focuses on simple direction cues, destination confirmation, and lightweight campus information.
+The team explored Spectacles for wearable AR navigation, but the Spectacles development workflow created technical challenges. The current demo direction uses Spectacles and Unity planning plus Meta Quest Oculus support to demonstrate navigation across the user environment through LiDAR scan labeling and AR-style navigation cues.
 
-## 1:45-2:15 - User Scenarios
+### 1:50-2:20 - User Scenarios
 
-Show:
-- Scenario 1: classroom navigation
-- Scenario 2: activity discovery
+Show James and Sam scenarios.
 
 Narration:
-In the first scenario, a first-year student follows AR cues to arrive at the correct classroom. In the second scenario, a social student discovers an activity and navigates directly to the event location. These scenarios show how CampusConnect supports both academic and social campus needs.
+In the first scenario, James follows navigation cues to find a classroom and confirm the correct door. In the second scenario, Sam discovers a nearby campus activity and navigates to the event location.
 
-## 2:15-2:40 - Evaluation and Future Work
+### 2:20-2:50 - Evaluation and Future Work
 
-Show:
-- Evaluation plan slide or prototype images
-
-Narration:
-We plan to evaluate clarity, confidence, stress, safety, and usefulness with student testers. Future work includes improving indoor tracking, adding richer room and event information, and expanding the Spectacles demo into a more complete campus navigation experience.
-
-## 2:40-2:55 - Closing
-
-Show:
-- CampusConnect title and website link
+Show evaluation plan or final concept view.
 
 Narration:
-CampusConnect helps students move through campus with less stress, less screen attention, and more confidence.
+The prototype should be evaluated with 3-5 users. We plan to measure effectiveness, efficiency, and satisfaction, including arrival accuracy, completion time, confidence, safety, stress, and usefulness. Future work includes better indoor tracking, real building maps, richer room data, and more natural wearable AR interaction.
 
-## What to Record
+## Upload Checklist
 
-- 5-8 seconds: title slide
-- 15-20 seconds: problem statement
-- 25-35 seconds: storyboard and low-fidelity prototype
-- 35-45 seconds: Spectacles or Lens Studio demo
-- 20-30 seconds: two user scenarios
-- 15-20 seconds: evaluation and future work
-
-## Export Checklist
-
-- Length: 2-3 minutes
-- Includes title, team members, date, project goal
-- Shows low-fidelity prototype
-- Shows working prototype or Spectacles demo progress
-- Upload to YouTube or Google Drive
-- Put the final link in the website and report
+- Export as MP4
+- Upload to YouTube unlisted or Google Drive
+- Make sure sharing is public or anyone-with-link
+- Add the final link to the website and report
