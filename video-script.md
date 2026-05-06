@@ -60,4 +60,5 @@ The prototype should be evaluated with 3-5 users. We plan to measure effectivene
 - Export as MP4
 - Upload to YouTube unlisted or Google Drive
 - Make sure sharing is public or anyone-with-link
-- Add the final link to the website and report
+- Demo video link: https://youtu.be/OVTgOH79kqs
+- Add the final link to the report media links section
