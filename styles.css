@@ -235,3 +235,16 @@ ul {
     grid-template-columns: 1fr;
   }
 }
+.video-button {
+  display: grid;
+  place-content: center;
+  min-height: 240px;
+  padding: 32px;
+  background: #5a8f20;
+  color: white;
+  font-size: 40px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
