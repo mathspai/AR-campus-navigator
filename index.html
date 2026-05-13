@@ -18,10 +18,10 @@
         <p class="eyebrow">MR Campus Navigation System</p>
         <h1>CampusConnect</h1>
         <p class="subtitle">
-          A hands-free campus navigation concept that combines AR guidance,
-          room-level cues, and social activity discovery.
+          A hands-free campus navigation prototype focused on named AR anchors
+          and destination guidance.
         </p>
-        <p class="team">David Loja · Minghao Wong</p>
+        <p class="team">David Loja / Minghao Wong</p>
       </div>
     </header>
 
@@ -33,16 +33,17 @@
             <h3>David Loja</h3>
             <p>
               Problem framing, persona development, storyboard concept, user
-              scenario design, Unity prototype development, evaluation planning,
-              and presentation/report content.
+              scenario design, evaluation planning, and presentation/report
+              content.
             </p>
           </article>
           <article>
             <h3>Minghao Wong</h3>
             <p>
               Prototype concept development, indoor navigation pipeline planning,
-              Spectacles demo exploration, technical flow, website assets, and
-              report integration.
+              Quest 3 prototype development, independent implementation of
+              anchor placement/selection/naming and navigation logic, website
+              assets, and report integration.
             </p>
           </article>
         </div>
@@ -51,7 +52,7 @@
       <section id="background" class="section two-column">
         <div>
           <p class="eyebrow">Background</p>
-          <h2>Campus navigation needs room-level guidance, not just a map pin.</h2>
+          <h2>Campus navigation needs destination guidance, not just a map pin.</h2>
         </div>
         <div>
           <p>
@@ -61,10 +62,10 @@
             trying to reach a classroom quickly.
           </p>
           <p>
-            CampusConnect combines spatial navigation with a social information
-            layer. AR arrows guide students to destinations, highlighted doors
-            confirm rooms or event spaces, and social icons can show nearby
-            events, study groups, or clubs.
+            CampusConnect began as a broader campus guidance concept. The
+            working prototype is now scoped to the core loop needed to make the
+            project run end-to-end: place a named spatial anchor, select it as a
+            destination, and follow AR navigation cues toward that location.
           </p>
         </div>
       </section>
@@ -75,16 +76,15 @@
           <article>
             <h3>Academic Navigation</h3>
             <p>
-              A first-year student follows AR arrows to find the correct
-              classroom. The door is highlighted with course or room details to
-              reduce confusion.
+              A first-year student follows AR guidance to find the correct
+              classroom or building point that has been saved as a named anchor.
             </p>
           </article>
           <article>
-            <h3>Social Discovery</h3>
+            <h3>Activity Location Navigation</h3>
             <p>
-              A social student sees nearby event icons, selects an activity, and
-              starts navigation directly to the meeting location.
+              A social student selects a saved activity location, such as a club
+              room or meeting space, and starts navigation to that named anchor.
             </p>
           </article>
         </div>
@@ -95,7 +95,7 @@
         <h2>Two intended user stories</h2>
         <p>
           James uses CampusConnect to find a classroom, while Sam uses it to
-          discover and navigate to a social activity.
+          reach a saved campus activity location.
         </p>
         <div class="image-list">
           <figure>
@@ -107,8 +107,8 @@
             <figcaption>James follows AR guidance and confirms the classroom.</figcaption>
           </figure>
           <figure>
-            <img src="assets/storyboard-3.png" alt="Sam discovers nearby campus activities">
-            <figcaption>Sam discovers nearby campus activities.</figcaption>
+            <img src="assets/storyboard-3.png" alt="Sam discovers a campus activity location">
+            <figcaption>Sam identifies a campus activity location.</figcaption>
           </figure>
           <figure>
             <img src="assets/storyboard-4.png" alt="Sam arrives and meets people at the activity">
@@ -119,15 +119,15 @@
 
       <section id="prototype" class="section media-section">
         <p class="eyebrow">Low-Fidelity Prototype</p>
-        <h2>Route layout and destination selection</h2>
+        <h2>Route planning and destination selection</h2>
         <p>
-          The low-fidelity prototype uses a simplified campus map to think
-          through route layout, direction cues, and destination selection before
-          building the wearable AR demo.
+          The low-fidelity prototype uses a simplified campus layout to think
+          through route direction, destination selection, and where anchors
+          should be placed before building the Quest 3 demo.
         </p>
         <figure class="single-figure small">
-          <img src="assets/lowfi-map.png" alt="Campus route and minimap concept">
-          <figcaption>Campus route / minimap concept.</figcaption>
+          <img src="assets/lowfi-map.png" alt="Early campus route planning sketch">
+          <figcaption>Early route planning and destination layout sketch.</figcaption>
         </figure>
       </section>
 
@@ -137,7 +137,7 @@
         <p>
           Reality sketches show what users may see while using the app in a real
           environment. These sketches support the transition from concept drawings
-          to the Spectacles and Meta Quest demo direction.
+          to the Quest 3 working prototype.
         </p>
         <div class="image-list split">
           <figure>
@@ -157,11 +157,11 @@
 
       <section class="section media-section">
         <p class="eyebrow">Reality Sequence</p>
-        <h2>How arrows, minimaps, and level views work together</h2>
+        <h2>How direction cues and destinations work together</h2>
         <p>
-          The reality sequence explains how arrows, minimaps, room selection, and
-          building-level views work together. It also shows how the system could
-          support more detailed 3D views when users need extra spatial context.
+          The reality sequence explains how direction cues and destination
+          selection could work together. The current prototype focuses on the
+          named-anchor navigation part of this flow.
         </p>
         <div class="image-list split">
           <figure>
@@ -169,8 +169,8 @@
             <figcaption>Step-by-step navigation flow.</figcaption>
           </figure>
           <figure>
-            <img src="assets/reality-2.jpg" alt="Detailed 3D level-view sketch">
-            <figcaption>Detailed 3D / level-view sketch.</figcaption>
+            <img src="assets/reality-2.jpg" alt="Detailed spatial planning sketch">
+            <figcaption>Detailed spatial planning sketch.</figcaption>
           </figure>
         </div>
       </section>
@@ -178,26 +178,28 @@
       <section id="demo" class="section demo-section">
         <div>
           <p class="eyebrow">Working Prototype</p>
-          <h2>Spectacles and Meta Quest demo direction</h2>
+          <h2>Quest 3 named-anchor navigation</h2>
           <p>
-            The team explored a Spectacles-based demo to show the core value of
-            CampusConnect through wearable AR. Due to complexity in the
-            Spectacles development workflow, the current demo uses Spectacles /
-            Unity planning and Meta Quest Oculus support to demonstrate navigation
-            across the user environment through LiDAR scan labeling.
+            The working demo was narrowed to the functions needed to prove the
+            core idea: placing a destination anchor, naming it, selecting a saved
+            anchor, and navigating toward it. The final prototype is demonstrated
+            on Meta Quest 3, where Minghao independently refined the navigation
+            logic so the project could be shown as a complete route flow instead
+            of only static concept screens.
           </p>
           <ul>
-            <li>Development platform: Spectacles / Unity workflow</li>
-            <li>Display: Spectacles plus Meta Quest Oculus</li>
-            <li>Tracking: MultiSet path-relative navigation cues</li>
-            <li>Interaction: destination selection, AR cues, and arrival confirmation</li>
+            <li>Platform: Meta Quest 3 mixed-reality prototype</li>
+            <li>Core function 1: place, name, and save AR anchors</li>
+            <li>Core function 2: select a saved anchor as the destination</li>
+            <li>Navigation: directional guidance updates toward the selected anchor</li>
+            <li>Interaction: destination selection, navigation cues, and arrival feedback</li>
           </ul>
         </div>
         <div class="video-card">
-          <a class="video-button" href="https://youtu.be/OVTgOH79kqs" target="_blank" rel="noopener">
-            Watch Demo Video
+          <a class="video-button" href="https://youtu.be/xjex9mon0eM" target="_blank" rel="noopener">
+            <span>Watch Demo Video</span>
+            <small>Open CampusConnect prototype video on YouTube</small>
           </a>
-          <p>CampusConnect prototype video.</p>
         </div>
       </section>
 
@@ -208,22 +210,22 @@
             <h3>Scenario 1: Classroom Navigation</h3>
             <p>
               Visual implementation: route arrows, waypoint labels, classroom
-              label, destination door highlight, and optional floor context.
+              or room labels, and destination feedback based on saved anchors.
             </p>
             <p>
-              Interaction implementation: select a classroom, load route cues,
-              progress through cue sequence, and confirm arrival.
+              Interaction implementation: place and name a classroom anchor,
+              select it later, start navigation, and follow the cue until arrival.
             </p>
           </article>
           <article>
-            <h3>Scenario 2: Activity Navigation</h3>
+            <h3>Scenario 2: Activity Location Navigation</h3>
             <p>
-              Visual implementation: social icons, activity labels, and route
-              arrows leading to the event room or meeting area.
+              Visual implementation: an activity room or meeting space is saved
+              as a named campus destination.
             </p>
             <p>
-              Interaction implementation: select an event icon or activity name,
-              switch into navigation mode, and confirm the event location.
+              Interaction implementation: select the saved activity anchor and
+              use the same navigation flow to reach the location.
             </p>
           </article>
         </div>
@@ -236,30 +238,63 @@
         </div>
         <div>
           <p>
-            The prototype should be evaluated with 3-5 undergraduate or graduate
-            students, preferably including first-year or campus-unfamiliar
-            students.
+            The prototype evaluation focuses on whether users can complete the
+            two implemented functions: creating/selecting named anchors and
+            following navigation cues to a destination.
           </p>
           <ul>
-            <li>Effectiveness: success rate, arrival accuracy, wrong-turn count</li>
-            <li>Efficiency: completion time, help requests, route corrections</li>
-            <li>Satisfaction: clarity, confidence, safety, stress, usefulness</li>
+            <li>Effectiveness: anchor task completion, correct destination selection, arrival success</li>
+            <li>Efficiency: time to create/select a destination, help requests, route corrections</li>
+            <li>Satisfaction: clarity, confidence, safety/comfort, usefulness, stress reduction</li>
           </ul>
-          <p>
-            Results will be updated after user testing because the original
-            prototype had an SDK issue that could not be solved before the
-            report update.
-          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Prototype Evaluation Results</h2>
+        <div class="scenario-grid">
+          <article>
+            <h3>Effectiveness</h3>
+            <p>
+              The end-to-end flow was understandable: users could connect a
+              named anchor to a real destination, select it later, and follow the
+              navigation cue toward it.
+            </p>
+          </article>
+          <article>
+            <h3>Efficiency</h3>
+            <p>
+              The workflow is fastest after anchors already exist. Initial
+              anchor placement takes more care because the destination must be
+              positioned and named clearly.
+            </p>
+          </article>
+          <article>
+            <h3>Satisfaction</h3>
+            <p>
+              The hands-free navigation direction was useful for unfamiliar
+              campus spaces. Future versions should improve arrival feedback,
+              visual contrast, and tracking stability.
+            </p>
+          </article>
+          <article>
+            <h3>Current Scope</h3>
+            <p>
+              The live demo focuses on anchor placement, anchor naming,
+              destination selection, and navigation. The richer social-event
+              layer remains future work.
+            </p>
+          </article>
         </div>
       </section>
 
       <section class="section highlight">
         <h2>Future Work</h2>
         <p>
-          Future work includes improving indoor tracking accuracy, connecting
-          routes to real building maps, adding reliable room and course
-          information, expanding event and club data, and refining the wearable
-          AR interaction so users can select destinations naturally.
+          Future work includes improving anchor placement accuracy, making
+          Quest 3 tracking more stable, supporting a shared campus anchor
+          database, and adding reliable room or event information after the core
+          navigation is stable.
         </p>
       </section>
     </main>
